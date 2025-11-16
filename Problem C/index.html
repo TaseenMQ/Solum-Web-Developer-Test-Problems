@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login Page</title>
+
+  <!-- Linking stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- Main App Container -->
+  <div class="app">
+
+    <!-- Card wrapper for login + welcome screens -->
+    <div class="card">
+
+      <!-- ===========================
+           LOGIN FORM SECTION
+           =========================== -->
+      <form id="login-form" class="form" novalidate>
+        <h1 class="title">Login</h1>
+        <p class="subtitle">Access your account</p>
+
+        <!-- Email Field -->
+        <div class="field">
+          <label for="email">Email</label>
+          <input
+            type="email"
+            id="email"
+            placeholder="you@example.com"
+            autocomplete="email"
+          />
+          <p class="error" id="email-error"></p>
+        </div>
+
+        <!-- Password Field -->
+        <div class="field">
+          <label for="password">Password</label>
+          <input
+            type="password"
+            id="password"
+            placeholder="Enter your password"
+            autocomplete="current-password"
+          />
+          <p class="error" id="password-error"></p>
+        </div>
+
+        <!-- Login Button -->
+        <button type="submit" class="btn">Login</button>
+
+        <!-- Forgot Password Link (not functional but included for UI completeness) -->
+        <a href="#" class="forgot-link">Forgot password?</a>
+      </form>
+
+
+      <!-- ===========================
+           WELCOME SCREEN
+           =========================== -->
+      <div id="welcome" class="welcome hidden">
+        <h1>Welcome, <span id="user-email"></span>!</h1>
+
+        <!-- Logout Button -->
+        <button id="logout-btn" class="btn secondary">Logout</button>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Load JS -->
+  <script src="script.js"></script>
+</body>
+</html>
